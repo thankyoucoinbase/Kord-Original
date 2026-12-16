@@ -1,0 +1,15 @@
+using System;
+
+namespace Oculus.Platform.Models
+{
+	public class PaidOffer
+	{
+		public readonly Price Price;
+
+		public readonly OfferTerm SubscriptionTerm;
+
+		public PaidOffer(IntPtr o)
+		{
+		}
+	}
+}

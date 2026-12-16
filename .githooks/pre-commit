@@ -1,0 +1,5 @@
+#!/bin/sh
+# Runs the repository checks on the staged change. Enable once per clone:
+#   git config core.hooksPath .githooks
+# See Docs/Development/Git-Workflow.md.
+python -I "$(git rev-parse --show-toplevel)/Tools/Validation/validate_repo.py" --staged

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/main scene.unity
+    guid: 3b81a0966ce1128355e79c5e3b1d85ec
+  - enabled: 1
+    path: Assets/Scenes/FUcked scene.unity
+    guid: 5542a43244ecf09e9a7e73ee337ef6a1
+  - enabled: 1
+    path: Assets/Scenes/monument.unity
+    guid: 1710c09e062b5cea3487a2e03a778603
+  - enabled: 1
+    path: Assets/Scenes/kids party.unity
+    guid: ef4489c3068197583d860e4b621e99d3
+  - enabled: 1
+    path: Assets/Scenes/lair.unity
+    guid: 34c71495ba1113403c257ac6b3fd38ce
+  - enabled: 1
+    path: Assets/Scenes/tiling.unity
+    guid: ca4a7e95252bb642c9d5433f6c486763
+  - enabled: 1
+    path: Assets/Scenes/book.unity
+    guid: dacbd3564a9f34bf39c575723af5f892
+  m_configObjects: {}

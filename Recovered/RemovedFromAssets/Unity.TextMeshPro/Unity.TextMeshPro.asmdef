@@ -1,0 +1,9 @@
+{
+  "name": "Unity.TextMeshPro",
+  "references": [
+    "UnityEngine.UI",
+    "UnityEditor.CoreModule",
+    "UnityEditor.TextCoreFontEngineModule"
+  ],
+  "allowUnsafeCode": true
+}

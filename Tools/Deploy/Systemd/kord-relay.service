@@ -1,0 +1,29 @@
+# Kord relay for the game's original networking. Capped and low in CPU priority: the server is
+# shared with other services, which must always win.
+[Unit]
+Description=Kord relay (Svyaz over LiteNetLib)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=kord-relay
+Group=kord-relay
+WorkingDirectory=/opt/kord-relay
+ExecStart=/opt/kord-relay/kord-relay 7777
+KillSignal=SIGTERM
+TimeoutStopSec=10
+Restart=on-failure
+RestartSec=3
+LimitNOFILE=4096
+Nice=10
+CPUWeight=20
+CPUQuota=100%
+MemoryMax=512M
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+
+[Install]
+WantedBy=multi-user.target

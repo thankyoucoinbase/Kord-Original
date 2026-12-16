@@ -1,0 +1,71 @@
+# ---- Unity (generated per machine; never commit) ----
+/KORD/[Ll]ibrary/
+/KORD/[Tt]emp/
+/KORD/[Oo]bj/
+/KORD/[Ll]ogs/
+/KORD/[Uu]ser[Ss]ettings/
+/KORD/[Bb]uild/
+/KORD/[Bb]uilds/
+/KORD/MemoryCaptures/
+/KORD/*.csproj
+/KORD/*.sln
+/KORD/*.slnx
+/KORD/*.user
+/KORD/*.pidb
+/KORD/*.booproj
+/KORD/*.svd
+/KORD/*.pdb
+/KORD/*.mdb
+/KORD/*.opendb
+/KORD/*.VC.db
+/KORD/sysinfo.txt
+/KORD/crashlytics-build.properties
+/KORD/Assets/AssetStoreTools*
+*.apk
+*.aab
+*.unitypackage
+*.unitypackage.meta
+
+# Over 100 MB of YAML, stored compressed in KORD/LargeAssets (Tools/Build/large_assets.py)
+/KORD/Assets/Scenes/kids party/LightProbes.asset
+/KORD/Assets/Scenes/monument/LightProbes.asset
+
+# ---- Deploy target (host, SSH key file) ----
+/Tools/Deploy/local.env
+
+# ---- Relay build output ----
+/Server/**/bin/
+/Server/**/obj/
+/Server/Publish/
+
+# ---- IDEs ----
+.vs/
+.vscode/
+.idea/
+.claude/
+*.swp
+*.suo
+
+# ---- OS ----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# ---- Local work, logs and scratch ----
+/Logs/
+/Scratch/
+*.tmp
+*.bak
+__pycache__/
+*.pyc
+
+# ---- Secrets (configure locally, never commit; see Docs/Development/Setup.md) ----
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem

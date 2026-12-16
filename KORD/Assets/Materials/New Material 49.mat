@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: New Material 49
+  m_Shader: {fileID: 4800000, guid: ec3a9323d9b39880c2912fca6992972c, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _MainTex:
+        m_Texture: {fileID: 2800000, guid: ed53a5a618d15f962cde7e3f6e1693e2, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _BakeryVolRotation: 0
+      _BakeryVolume: 0
+      _BakeryVolumeMask: 0
+      _BladeHeight: 2
+      _BumpScale: 1
+      _Cutoff: 0.657
+      _DetailNormalMapScale: 1
+      _DstBlend: 0
+      _GlossMapScale: 1
+      _Glossiness: 0.5
+      _GlossyReflections: 1
+      _Metallic: 0
+      _Mode: 0
+      _OcclusionStrength: 1
+      _Parallax: 0.02
+      _RootHeight: 29.74
+      _SmoothnessTextureChannel: 0
+      _SpecularHighlights: 1
+      _SrcBlend: 1
+      _UVSec: 0
+      _WindScale: 5
+      _WindSpeed: 1.42
+      _WindStrength: 0.66
+      _ZWrite: 1
+    m_Colors:
+      _Color: {r: 0.9218983, g: 1, b: 0.7877358, a: 1}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+      _GrassFade: {r: 10000, g: 10001, b: 0, a: 0}
+      _ProbeLight: {r: 1, g: 1, b: 1, a: 1}
+      _WindDirection: {r: 1, g: 1, b: 0.3, a: 0}
+  m_BuildTextureStacks: []

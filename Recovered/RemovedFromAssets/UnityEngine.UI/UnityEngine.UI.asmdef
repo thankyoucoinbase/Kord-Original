@@ -1,0 +1,7 @@
+{
+  "name": "UnityEngine.UI",
+  "references": [
+    "UnityEditor.CoreModule"
+  ],
+  "allowUnsafeCode": true
+}

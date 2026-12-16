@@ -1,0 +1,9 @@
+{
+  "name": "Unity.XR.Oculus",
+  "references": [
+    "Unity.InputSystem",
+    "Unity.XR.Management",
+    "UnityEngine.UI"
+  ],
+  "allowUnsafeCode": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Unity.XR.OpenXR.Features.ConformanceAutomation",
+  "references": [
+    "Unity.XR.OpenXR",
+    "Unity.InputSystem",
+    "Unity.XR.Management",
+    "UnityEngine.UI"
+  ],
+  "allowUnsafeCode": true
+}

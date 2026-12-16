@@ -1,0 +1,75 @@
+using UnityEngine;
+
+namespace Oculus.Platform
+{
+	public class VoipAudioSourceHiLevel : MonoBehaviour
+	{
+		public class FilterReadDelegate : MonoBehaviour
+		{
+			public VoipAudioSourceHiLevel parent;
+
+			private float[] scratchBuffer;
+
+			private void Awake()
+			{
+			}
+
+			private void OnAudioFilterRead(float[] data, int channels)
+			{
+			}
+		}
+
+		private int initialPlaybackDelayMS;
+
+		public AudioSource audioSource;
+
+		public float peakAmplitude;
+
+		protected IVoipPCMSource pcmSource;
+
+		private static int audioSystemPlaybackFrequency;
+
+		private static bool verboseLogging;
+
+		public ulong senderID
+		{
+			get
+			{
+				return default;
+			}
+			set
+			{
+			}
+		}
+
+		protected void Stop()
+		{
+		}
+
+		private VoipSampleRate SampleRateToEnum(int rate)
+		{
+			return VoipSampleRate.Unknown;
+		}
+
+		protected void Awake()
+		{
+		}
+
+		private void Start()
+		{
+		}
+
+		protected virtual void CreatePCMSource()
+		{
+		}
+
+		protected static int MSToElements(int ms)
+		{
+			return 0;
+		}
+
+		private void Update()
+		{
+		}
+	}
+}

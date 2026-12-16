@@ -1,0 +1,8 @@
+{
+  "name": "Normal.Realtime.Shared",
+  "references": [
+    "Normal.Realtime",
+    "Newtonsoft.Json"
+  ],
+  "allowUnsafeCode": true
+}

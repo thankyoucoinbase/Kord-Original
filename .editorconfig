@@ -1,0 +1,30 @@
+# Editor settings for KORD. Applies to files outside KORD/Assets too.
+root = true
+
+[*]
+charset = utf-8
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.cs]
+# Rebuilt scripts use tabs and Allman braces; keep each file's existing line endings.
+indent_style = tab
+indent_size = 4
+end_of_line = crlf
+csharp_new_line_before_open_brace = all
+
+[*.{py,ps1}]
+indent_style = space
+indent_size = 4
+
+[*.{md,yml,yaml,json}]
+indent_style = space
+indent_size = 2
+
+[*.md]
+trim_trailing_whitespace = false
+
+[*.{unity,prefab,asset,meta,mat,anim,controller}]
+# Unity writes these; never reformat them.
+trim_trailing_whitespace = false
+insert_final_newline = false

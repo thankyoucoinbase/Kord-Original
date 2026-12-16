@@ -1,0 +1,9 @@
+{
+  "name": "Unity.XR.OpenXR",
+  "references": [
+    "Unity.InputSystem",
+    "Unity.XR.Management",
+    "UnityEngine.UI"
+  ],
+  "allowUnsafeCode": true
+}

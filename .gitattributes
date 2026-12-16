@@ -1,0 +1,40 @@
+# Line endings: git stores text with LF; the working tree follows each type below.
+* text=auto
+
+# C# keeps CRLF in the working tree (the rebuilt scripts are CRLF; a few constructor files are LF
+# and are normalised the next time they change).
+*.cs        text eol=crlf
+*.ps1       text eol=crlf
+*.sh        text eol=lf
+.githooks/* text eol=lf
+# Unity YAML: text, merged with Unity's Smart Merge when it is configured
+# (Docs/Development/Git-Workflow.md).
+*.unity     text merge=unityyamlmerge
+*.prefab    text merge=unityyamlmerge
+*.asset     merge=unityyamlmerge
+*.meta      text
+*.mat       text
+*.anim      text
+*.controller text
+# Binary assets (no diff, no line-ending changes). Git LFS is not used: see
+# Docs/History/Decisions.md (D-004).
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.tga   binary
+*.psd   binary
+*.exr   binary
+*.hdr   binary
+*.fbx   binary
+*.obj   binary
+*.blend binary
+*.ogg   binary
+*.wav   binary
+*.mp3   binary
+*.ttf   binary
+*.otf   binary
+*.dll   binary
+*.so    binary
+*.apk   binary
+*.bytes binary
+*.xz    binary
